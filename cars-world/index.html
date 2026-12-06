@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cars World - Discover Amazing Cars & Facts</title>
+  <meta name="description" content="Explore the world's most iconic cars - from vintage classics to modern hypercars. Learn fun facts, specs, and history.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Cars World Home">
+        <svg class="logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M6 20a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm20 0a4 4 0 1 1 8 0 4 4 0 0 1-8 0z" stroke="currentColor" stroke-width="2"/>
+          <path d="M4 20h24M8 20V8c0-2.2 1.8-4 4-4h8c2.2 0 4 1.8 4 4v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12 8L10 4h12l-2 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">Cars World</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+          <span class="hamburger"></span>
+        </button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="#featured" class="nav-link">Featured</a></li>
+          <li><a href="#all-cars" class="nav-link">All Cars</a></li>
+          <li><a href="#by-category" class="nav-link">By Category</a></li>
+          <li><a href="#fun-facts" class="nav-link">Fun Facts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-content">
+        <h1 id="hero-title" class="hero-title">Discover the World's Most <span class="highlight">Iconic Cars</span></h1>
+        <p class="hero-subtitle">From the Model T that put the world on wheels to 1,900 HP electric hypercars — explore 100+ years of automotive history, engineering marvels, and fascinating facts.</p>
+        <div class="hero-stats" aria-label="Site statistics">
+          <div class="stat">
+            <span class="stat-number" data-count="12">0</span>
+            <span class="stat-label">Legendary Cars</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="100">0</span>
+            <span class="stat-label">Years of History</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="1914">0</span>
+            <span class="stat-label">Max Horsepower</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="258">0</span>
+            <span class="stat-label">Top Speed (mph)</span>
+          </div>
+        </div>
+        <a href="#all-cars" class="btn btn-primary btn-large">Explore Cars</a>
+      </div>
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+    </section>
+
+    <section id="featured" class="featured-section" aria-labelledby="featured-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="featured-title" class="section-title">Featured Legends</h2>
+          <p class="section-subtitle">The cars that changed everything — pioneers, record-breakers, and cultural icons</p>
+        </header>
+        <div class="featured-grid" id="featured-grid" role="list" aria-label="Featured cars">
+        </div>
+      </div>
+    </section>
+
+    <section id="all-cars" class="all-cars-section" aria-labelledby="all-cars-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="all-cars-title" class="section-title">All Cars</h2>
+          <p class="section-subtitle">Browse the complete collection — search, filter, and discover</p>
+        </header>
+
+        <div class="filters-bar" role="search" aria-label="Car filters">
+          <div class="search-wrapper">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="M21 21l-4.35-4.35"/>
+            </svg>
+            <input type="search" id="search-input" class="search-input" placeholder="Search cars by name, manufacturer, or fact..." aria-label="Search cars">
+          </div>
+          <div class="filter-chips" role="group" aria-label="Filter by category">
+            <button class="filter-chip active" data-filter="category" data-value="All" aria-pressed="true">All</button>
+          </div>
+          <div class="filter-chips" role="group" aria-label="Filter by country">
+            <button class="filter-chip active" data-filter="country" data-value="All" aria-pressed="true">All Countries</button>
+          </div>
+          <button id="clear-filters" class="btn btn-secondary btn-sm" hidden>Clear Filters</button>
+        </div>
+
+        <div class="cars-grid" id="cars-grid" role="list" aria-label="All cars">
+        </div>
+
+        <div class="no-results" id="no-results" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="M21 21l-4.35-4.35"/>
+            <path d="M8 8l6 6M14 8l-6 6"/>
+          </svg>
+          <h3>No cars found</h3>
+          <p>Try adjusting your search or filters</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="by-category" class="category-section" aria-labelledby="category-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="category-title" class="section-title">Explore by Category</h2>
+          <p class="section-subtitle">Every type of automotive legend</p>
+        </header>
+        <div class="category-grid" id="category-grid" role="list" aria-label="Car categories">
+        </div>
+      </div>
+    </section>
+
+    <section id="fun-facts" class="facts-section" aria-labelledby="facts-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="facts-title" class="section-title">Amazing Car Facts</h2>
+          <p class="section-subtitle">Did you know? Mind-blowing trivia from automotive history</p>
+        </header>
+        <div class="facts-carousel" id="facts-carousel" role="list" aria-label="Fun car facts">
+        </div>
+        <div class="carousel-controls" aria-label="Carousel navigation">
+          <button class="carousel-btn" id="prev-fact" aria-label="Previous fact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </button>
+          <div class="carousel-dots" id="carousel-dots" aria-label="Fact indicators"></div>
+          <button class="carousel-btn" id="next-fact" aria-label="Next fact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="compare-section" aria-labelledby="compare-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="compare-title" class="section-title">Compare Specs</h2>
+          <p class="section-subtitle">See how legends stack up side by side</p>
+        </header>
+        <div class="compare-selector">
+          <div class="compare-select">
+            <label for="compare-1" class="visually-hidden">First car to compare</label>
+            <select id="compare-1" aria-label="First car to compare">
+              <option value="">Select a car...</option>
+            </select>
+          </div>
+          <span class="compare-vs" aria-hidden="true">vs</span>
+          <div class="compare-select">
+            <label for="compare-2" class="visually-hidden">Second car to compare</label>
+            <select id="compare-2" aria-label="Second car to compare">
+              <option value="">Select a car...</option>
+            </select>
+          </div>
+        </div>
+        <div class="compare-table-wrapper" id="compare-table-wrapper" hidden>
+          <table class="compare-table" id="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Specification</th>
+                <th scope="col" id="compare-1-name"></th>
+                <th scope="col" id="compare-2-name"></th>
+              </tr>
+            </thead>
+            <tbody id="compare-tbody">
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="Cars World Home">
+          <svg class="logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M6 20a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm20 0a4 4 0 1 1 8 0 4 4 0 0 1-8 0z" stroke="currentColor" stroke-width="2"/>
+            <path d="M4 20h24M8 20V8c0-2.2 1.8-4 4-4h8c2.2 0 4 1.8 4 4v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 8L10 4h12l-2 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="logo-text">Cars World</span>
+        </a>
+        <p>An educational resource for car enthusiasts and students. Learn about automotive history, engineering, and culture.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#featured">Featured Cars</a></li>
+            <li><a href="#all-cars">All Cars</a></li>
+            <li><a href="#by-category">By Category</a></li>
+            <li><a href="#fun-facts">Fun Facts</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#all-cars">Vintage & Classics</a></li>
+            <li><a href="#all-cars">Sports & Muscle</a></li>
+            <li><a href="#all-cars">Supercars & Hypercars</a></li>
+            <li><a href="#all-cars">Electric & Hybrid</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#">Data Sources</a></li>
+            <li><a href="#">Methodology</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Cars World. Built for learning. Images from Wikimedia Commons.</p>
+    </div>
+  </footer>
+
+  <div class="car-modal" id="car-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" tabindex="-1"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <div class="modal-body" id="modal-body">
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

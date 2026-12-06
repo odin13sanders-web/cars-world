@@ -1,0 +1,306 @@
+{
+  "cars": [
+    {
+      "id": "ford-model-t",
+      "name": "Ford Model T",
+      "year": 1908,
+      "manufacturer": "Ford Motor Company",
+      "country": "USA",
+      "type": "Vintage",
+      "category": "First Mass-Produced Car",
+      "engine": "2.9L Inline-4",
+      "horsepower": 20,
+      "topSpeed": "45 mph (72 km/h)",
+      "production": "15,000,000+",
+      "funFacts": [
+        "First car built on a moving assembly line",
+        "Only came in black from 1914-1925 to speed up production",
+        "Cost dropped from $850 to $260 over its production run",
+        "Had a 10-gallon gas tank under the front seat"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EFord Model T%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "volkswagen-beetle",
+      "name": "Volkswagen Beetle",
+      "year": 1938,
+      "manufacturer": "Volkswagen",
+      "country": "Germany",
+      "type": "Classic",
+      "category": "People's Car",
+      "engine": "1.1L Flat-4 (air-cooled)",
+      "horsepower": 25,
+      "topSpeed": "62 mph (100 km/h)",
+      "production": "21,500,000+",
+      "funFacts": [
+        "Designed by Ferdinand Porsche at Hitler's request for a 'people's car'",
+        "Air-cooled engine meant no radiator or antifreeze needed",
+        "Featured in Disney's 'The Love Bug' as Herbie",
+        "Production continued in Mexico until 2003"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EVolkswagen Beetle%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "mini-cooper",
+      "name": "Mini Cooper",
+      "year": 1959,
+      "manufacturer": "British Motor Corporation",
+      "country": "UK",
+      "type": "Classic",
+      "category": "Iconic Small Car",
+      "engine": "0.85L Inline-4",
+      "horsepower": 34,
+      "topSpeed": "72 mph (116 km/h)",
+      "production": "5,300,000+",
+      "funFacts": [
+        "Designed by Alec Issigonis during the Suez Crisis fuel shortage",
+        "Transverse engine and front-wheel drive saved space",
+        "Won the Monte Carlo Rally 3 times (1964, 1965, 1967)",
+        "The original was only 10 feet long but seated 4 adults"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EMini Cooper%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "porsche-911",
+      "name": "Porsche 911",
+      "year": 1964,
+      "manufacturer": "Porsche",
+      "country": "Germany",
+      "type": "Sports Car",
+      "category": "Rear-Engine Icon",
+      "engine": "2.0L Flat-6",
+      "horsepower": 130,
+      "topSpeed": "131 mph (210 km/h)",
+      "production": "1,100,000+",
+      "funFacts": [
+        "Only car to win Le Mans, Daytona, and Nürburgring in same year",
+        "Rear-engine layout unchanged for 60+ years",
+        "Originally called '901' until Peugeot claimed rights to 3-digit names with zero in middle",
+        "Over 70% of all 911s ever built are still on the road"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EPorsche 911%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "ford-mustang",
+      "name": "Ford Mustang",
+      "year": 1964,
+      "manufacturer": "Ford Motor Company",
+      "country": "USA",
+      "type": "Muscle Car",
+      "category": "Pony Car Pioneer",
+      "engine": "4.7L V8",
+      "horsepower": 271,
+      "topSpeed": "120 mph (193 km/h)",
+      "production": "10,000,000+",
+      "funFacts": [
+        "Created the 'pony car' class - affordable, sporty, long hood/short deck",
+        "22,000 orders on the first day of release",
+        "Featured in 'Bullitt' with Steve McQueen's famous chase scene",
+        "Only car to appear on the cover of Time and Newsweek same week"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EFord Mustang%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "toyota-corolla",
+      "name": "Toyota Corolla",
+      "year": 1966,
+      "manufacturer": "Toyota Motor Corporation",
+      "country": "Japan",
+      "type": "Compact",
+      "category": "World's Best-Selling Car",
+      "engine": "1.1L Inline-4",
+      "horsepower": 60,
+      "topSpeed": "87 mph (140 km/h)",
+      "production": "50,000,000+",
+      "funFacts": [
+        "Best-selling car nameplate in history (over 50 million)",
+        "Name means 'small crown' in Latin",
+        "One sells every 15 seconds somewhere in the world",
+        "Has been to space - a Corolla was used as a lunar rover prototype"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EToyota Corolla%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "lamborghini-countach",
+      "name": "Lamborghini Countach",
+      "year": 1974,
+      "manufacturer": "Lamborghini",
+      "country": "Italy",
+      "type": "Supercar",
+      "category": "Wedge-Shaped Legend",
+      "engine": "4.0L V12",
+      "horsepower": 375,
+      "topSpeed": "186 mph (300 km/h)",
+      "production": "2,049",
+      "funFacts": [
+        "'Countach' is Piedmontese dialect for 'wow!' or 'amazing!'",
+        "First production car with scissor doors",
+        "So wide the driver had to sit offset to the left",
+        "Poster car for an entire generation of 80s kids"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3ELamborghini Countach%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "honda-civic",
+      "name": "Honda Civic",
+      "year": 1972,
+      "manufacturer": "Honda Motor Company",
+      "country": "Japan",
+      "type": "Compact",
+      "category": "Reliability Benchmark",
+      "engine": "1.2L Inline-4",
+      "horsepower": 50,
+      "topSpeed": "87 mph (140 km/h)",
+      "production": "27,000,000+",
+      "funFacts": [
+        "CVCC engine met emissions standards without a catalytic converter",
+        "Saved Honda from bankruptcy in the 70s",
+        "The Type R holds FWD Nürburgring records",
+        "First Japanese car built in the USA (Ohio, 1982)"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EHonda Civic%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "ferrari-f40",
+      "name": "Ferrari F40",
+      "year": 1987,
+      "manufacturer": "Ferrari",
+      "country": "Italy",
+      "type": "Supercar",
+      "category": "Enzo's Last Masterpiece",
+      "engine": "2.9L Twin-Turbo V8",
+      "horsepower": 471,
+      "topSpeed": "201 mph (324 km/h)",
+      "production": "1,315",
+      "funFacts": [
+        "First production car to break 200 mph",
+        "No carpet, stereo, door handles, or power windows - pure weight savings",
+        "Body made of Kevlar, carbon fiber, and aluminum",
+        "Enzo Ferrari personally approved it before his death in 1988"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EFerrari F40%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "mclaren-f1",
+      "name": "McLaren F1",
+      "year": 1992,
+      "manufacturer": "McLaren Automotive",
+      "country": "UK",
+      "type": "Hypercar",
+      "category": "Greatest Road Car Ever",
+      "engine": "6.1L BMW V12",
+      "horsepower": 618,
+      "topSpeed": "240 mph (386 km/h)",
+      "production": "106",
+      "funFacts": [
+        "Central driving position with 2 passenger seats slightly behind",
+        "Held world's fastest production car record for 12 years",
+        "Gold foil in engine bay for heat reflection",
+        "Each took 3,000+ hours to build by hand"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EMcLaren F1%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "toyota-prius",
+      "name": "Toyota Prius",
+      "year": 1997,
+      "manufacturer": "Toyota Motor Corporation",
+      "country": "Japan",
+      "type": "Hybrid",
+      "category": "First Mass-Produced Hybrid",
+      "engine": "1.5L Inline-4 + Electric Motor",
+      "horsepower": 97,
+      "topSpeed": "106 mph (170 km/h)",
+      "production": "6,000,000+",
+      "funFacts": [
+        "'Prius' means 'to go before' in Latin",
+        "Started the hybrid revolution worldwide",
+        "Regenerative braking charges the battery while slowing down",
+        "Taxi fleets love them - some exceed 500,000 miles"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EToyota Prius%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "bugatti-veyron",
+      "name": "Bugatti Veyron",
+      "year": 2005,
+      "manufacturer": "Bugatti Automobiles",
+      "country": "France",
+      "type": "Hypercar",
+      "category": "1000 HP Land Rocket",
+      "engine": "8.0L Quad-Turbo W16",
+      "horsepower": 1001,
+      "topSpeed": "253 mph (407 km/h)",
+      "production": "450",
+      "funFacts": [
+        "10 radiators, 12.5L of coolant, 60,000L of air per minute at top speed",
+        "Tires cost $42,000/set and last 15 minutes at 253 mph",
+        "Key must be inserted and turned to 'Top Speed Mode' to unlock 253+ mph",
+        "Each engine takes 2 weeks to hand-build"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3EBugatti Veyron%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "tesla-model-s",
+      "name": "Tesla Model S",
+      "year": 2012,
+      "manufacturer": "Tesla, Inc.",
+      "country": "USA",
+      "type": "Electric",
+      "category": "EV Game Changer",
+      "engine": "Dual AC Induction Motors",
+      "horsepower": 670,
+      "topSpeed": "200 mph (322 km/h)",
+      "production": "500,000+",
+      "funFacts": [
+        "First EV to exceed 300 miles range (EPA)",
+        "17-inch touchscreen replaced almost all physical buttons",
+        "Ludicrous Mode: 0-60 mph in 2.3 seconds (Plaid)",
+        "Over-the-air updates add features while you sleep"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3ETesla Model S%3C/text%3E%3C/svg%3E"
+    },
+    {
+      "id": "rimac-nevera",
+      "name": "Rimac Nevera",
+      "year": 2021,
+      "manufacturer": "Rimac Automobili",
+      "country": "Croatia",
+      "type": "Electric Hypercar",
+      "category": "Fastest Production Car",
+      "engine": "4 Permanent Magnet Motors",
+      "horsepower": 1914,
+      "topSpeed": "258 mph (415 km/h)",
+      "production": "150",
+      "funFacts": [
+        "0-60 mph in 1.85 seconds - fastest accelerating production car",
+        "4 motors = torque vectoring for each wheel independently",
+        "Battery pack is a structural part of the chassis",
+        "From a Croatian startup that started in a garage"
+      ],
+      "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23141A24' width='800' height='600'/%3E%3Ctext x='400' y='300' font-family='system-ui, sans-serif' font-size='32' font-weight='600' fill='%23F8F6F1' text-anchor='middle' dominant-baseline='middle'%3ERimac Nevera%3C/text%3E%3C/svg%3E"
+    }
+  ],
+  "categories": [
+    "All",
+    "Vintage",
+    "Classic",
+    "Sports Car",
+    "Muscle Car",
+    "Compact",
+    "Supercar",
+    "Hypercar",
+    "Hybrid",
+    "Electric"
+  ],
+  "countries": [
+    "All",
+    "USA",
+    "Germany",
+    "UK",
+    "Japan",
+    "Italy",
+    "France",
+    "Croatia"
+  ]
+}
